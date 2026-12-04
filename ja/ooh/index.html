@@ -30,6 +30,7 @@
     .ooh section { margin: 0 0 60px; }
     .ooh h2 { margin: 0 0 14px; font-size: 24px; color: var(--title); letter-spacing: -0.02em; text-wrap: balance; }
     .ooh .intro { margin: 0 0 24px; font-size: 17px; }
+    body { word-break: normal; line-break: strict; } /* 일본어·중국어는 띄어쓰기가 없어 keep-all이면 줄이 안 바뀐다 */
     .products { display: grid; gap: 16px; }
     @media (min-width: 860px) { .products { grid-template-columns: repeat(3, 1fr); } }
     .product { border: 1px solid var(--line); border-top: 6px solid var(--title); border-radius: 16px; padding: 22px 20px; background: var(--card); }

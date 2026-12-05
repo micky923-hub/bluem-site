@@ -1,4 +1,4 @@
-<!-- 원본: 블루엠 표준 하네스 v0.12.1 (homepage). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치. -->
+<!-- 원본: 블루엠 표준 하네스 v0.15.2 (homepage). 이 파일은 고치지 말고 원본에서 고친 뒤 다시 설치. -->
 # 2층 홈페이지 규칙 (homepage)
 
 ## 페이지 기본
@@ -11,6 +11,7 @@
 ## 오픈 전·후
 * 정식 오픈 전에는 모든 페이지에 `<meta name="robots" content="noindex">`를 넣어 검색에 안 나오게 한다.
 * 오픈할 때 `launched`를 `true`로 바꾸고 noindex를 뺀다. 검사가 두 상태를 모두 확인한다.
+* 오픈 뒤에도 일부러 검색에서 숨기는 페이지(오래된 글 등, 대표 승인)는 `harness.config.json`의 `"noindexAllow": ["posts/old-*.html"]`(siteDir 기준, `*`·`**` 사용 가능)에 적는다. 목록 밖 noindex는 그대로 막는다.
 * 사이트 설정 파일에 이미 `launched`가 있으면 `harness.config.json`에 `"launchedFrom": "그 파일"`로 적어 한 곳에서만 관리한다.
 * 오픈 시 도메인 연결, 검색엔진 등록은 사람이 한다.
 
@@ -55,3 +56,4 @@
 * 자동 배포 워크플로의 배포 단계 앞에 `bash harness/checks/gate.sh`를 넣는다. 예시: 하네스 원본의 `types/homepage/examples/deploy-cloudflare-pages.yml`.
 * 배포 과정에서 이미 빌드했다면 `bash harness/checks/gate.sh --skip-build`로 검사만 돌린다.
 * `bluem-homepage-gate` 워크플로는 PR에서 미리 알려 주고 스크린샷을 남기는 용도다. 이것만으로는 배포가 멈추지 않는다.
+* GitHub Actions 시간을 아끼려고 화면 검사(스크린샷)는 PR에서만, 화면에 영향 있는 파일이 바뀐 때만 돈다. 기본 브랜치에 바로 올린 것은 관문(`gate.sh`)만 돈다. 그래서 작업은 브랜치에서 모아 PR로 올린다. 같은 브랜치에 연달아 올리면 앞의 검사는 취소된다.

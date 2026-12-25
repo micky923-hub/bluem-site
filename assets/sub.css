@@ -196,3 +196,10 @@ footer .yt:hover { color: #FF0000; }
 .page-head > .wrap { position: relative; z-index: 1; }
 :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 
+
+/* 디자인 2단계 (2026-12-25 대표 채택): 바닥글을 첫 화면과 같은 남색으로 */
+footer { position: relative; overflow: hidden; border-top: 0; padding: 40px 0 48px; background: var(--hero-bg); color: var(--on-navy-muted); }
+footer::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: var(--hero-grid); background-size: 28px 28px; }
+footer .wrap { position: relative; }
+footer a, footer .yt { color: var(--on-navy-muted); }
+footer .yt:hover { color: #fff; }

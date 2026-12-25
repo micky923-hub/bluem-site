@@ -169,6 +169,9 @@
       background: var(--navy);
     }
     .video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: var(--navy); }
+    .video-yt { margin: 12px 0 0; text-align: right; font-size: 15px; }
+    .video-yt a { color: var(--link); font-weight: 600; text-decoration: none; }
+    .video-yt a:hover { text-decoration: underline; }
 
     /* ④ 하는 일 */
     .cards { display: grid; gap: 16px; grid-template-columns: 1fr; }
@@ -439,14 +442,15 @@
       </div>
     </section>
 
-    <!-- ③ 소개 영상: 사이트에 직접 넣은 파일 assets/intro-video-ko.mp4 (원본·만드는 법은 본부 marketing/intro-video-v2/). 바꾸면 같은 이름으로 덮어쓴다 -->
+    <!-- ③ 소개 영상: 사이트에 직접 넣은 파일 assets/bluem-intro-video-v3-b-ko.mp4 (B안 v3, 자막 .vtt, 유튜브는 바깥 링크만. 원본·만드는 법은 본부 marketing/intro-video-v2/). 바꾸면 같은 이름으로 덮어쓴다 -->
     <section class="block" id="video">
       <div class="wrap reveal">
         <p class="label">Introduction</p>
         <h2>1分でわかるBlueM Partners <span style="font-size:.55em;color:var(--muted);font-weight:600">（韓国語）</span></h2>
         <div class="video">
-          <video src="/assets/intro-video-ko.mp4" poster="/assets/intro-video-poster.jpg" controls preload="none" playsinline aria-label="BlueM Partners 紹介動画（韓国語）"></video>
+          <video src="/assets/bluem-intro-video-v3-b-ko.mp4" poster="/assets/bluem-intro-video-v3-b-poster.jpg" controls preload="none" playsinline aria-label="BlueM Partners 紹介動画（韓国語）"><track kind="captions" src="/assets/bluem-intro-video-v3-b-ko.vtt" srclang="ko" label="韓国語"></video>
         </div>
+        <p class="video-yt"><a href="https://www.youtube.com/watch?v=te45W5gA77g" target="_blank" rel="noopener">YouTubeで見る ↗</a></p>
       </div>
     </section>
 

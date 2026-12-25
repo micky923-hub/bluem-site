@@ -398,6 +398,16 @@
 :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 @media (max-width: 640px) { .eyebrow { font-size: 12px; letter-spacing: .12em; gap: 10px; } .eyebrow::before { width: 20px; } }
 
+  
+/* 일하는 순서 4단계 (회사소개서와 같은 순서, 2026-12-25) */
+.steps-title { margin: 48px 0 18px; font-size: 20px; font-weight: 700; color: var(--title); letter-spacing: -0.02em; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .steps { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
+.step { position: relative; padding: 22px 20px 24px; border: 1px solid var(--line); border-radius: 10px; background: var(--soft); }
+.step-no { display: block; font-size: 28px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; color: var(--blue); margin-bottom: 12px; font-variant-numeric: tabular-nums; }
+.step strong { display: block; font-size: 17px; color: var(--title); margin-bottom: 6px; }
+.step p { margin: 0; font-size: 15px; color: var(--muted); line-height: 1.6; }
+@media (min-width: 760px) { .step:not(:last-child)::after { content: ""; position: absolute; top: 36px; right: -13px; width: 10px; height: 10px; border-top: 2px solid var(--sky); border-right: 2px solid var(--sky); transform: rotate(45deg); } }
   </style>
 </head>
 <body class="no-js">
@@ -515,6 +525,13 @@
             <p>我们追求的不是一次性的交易，而是成为您愿意再次合作的伙伴。</p>
           </div>
         </div>
+        <h3 class="steps-title reveal">合作流程</h3>
+        <ol class="steps">
+          <li class="step reveal"><span class="step-no" aria-hidden="true">01</span><strong>现状诊断</strong><p>先了解您的目标和现状，并加以整理。</p></li>
+          <li class="step reveal"><span class="step-no" aria-hidden="true">02</span><strong>策略与方案设计</strong><p>选择合适的媒体和方式，提供方案书和报价。</p></li>
+          <li class="step reveal"><span class="step-no" aria-hidden="true">03</span><strong>执行与销售代理</strong><p>从签约到投放、制作，由我们亲自推进。</p></li>
+          <li class="step reveal"><span class="step-no" aria-hidden="true">04</span><strong>成果报告</strong><p>结束后整理结果，向您汇报。</p></li>
+        </ol>
       </div>
     </section>
 

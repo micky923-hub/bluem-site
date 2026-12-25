@@ -115,8 +115,8 @@
       .hero { min-height: 600px; padding: 140px 0 110px; }
     }
     .hero .mark {
-      position: absolute; right: -6%; bottom: -4%;
-      width: min(62vw, 560px); opacity: .16; pointer-events: none;
+      position: absolute; right: max(16px, 4vw); top: 50%; transform: translateY(-50%);
+      width: min(46vw, 520px); height: auto; opacity: .16; pointer-events: none;
     }
     .eyebrow {
       margin: 0 0 18px; color: var(--sky);
@@ -185,7 +185,6 @@
     .top-nav a { color: rgba(255,255,255,.85); text-decoration: none; font-size: 15px; font-weight: 600; padding: 6px 10px; border-radius: 999px; }
     .top-nav a:hover { color: var(--on-dark); background: rgba(255,255,255,.08); }
     .top-nav a.nav-cta { background: var(--blue); color: var(--on-dark); }
-    @media (max-width: 640px) { .top-nav a:not(.nav-cta) { display: none; } .top-nav { margin-right: 8px; } }
     @media (max-width: 640px) { .hero .mark { opacity: .06; } }
     /* 목적별 길 */
     .paths { margin-top: 28px; }
@@ -368,6 +367,21 @@
     .fab-contact:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .fab-contact { transition: none; } }
 @media print { .fab-contact { display: none; } }
+    /* 휴대폰 메뉴 (☰ 버튼, assets/nav.js) */
+    .top-nav a { white-space: nowrap; }
+    .nav-toggle { display: none; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; margin-left: auto; padding: 0; border: 1px solid rgba(255,255,255,.35); border-radius: 10px; background: transparent; color: var(--on-dark); cursor: pointer; }
+    .nav-toggle svg { width: 20px; height: 20px; }
+    .nav-toggle .x { display: none; }
+    .top.menu-open .nav-toggle .x { display: block; } .top.menu-open .nav-toggle .bars { display: none; }
+    .nav-toggle:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
+    @media (max-width: 860px) {
+      .nav-toggle { display: inline-flex; }
+      .top .wrap { position: relative; }
+      .top-nav, .sub-nav { display: none; position: absolute; left: 12px; right: 12px; top: calc(100% + 10px); margin: 0; z-index: 30; flex-direction: column; align-items: stretch; gap: 2px; padding: 8px; background: var(--navy); border: 1px solid rgba(255,255,255,.16); border-radius: 14px; box-shadow: 0 18px 40px rgba(0,0,0,.28); }
+      .top.menu-open .top-nav, .top.menu-open .sub-nav { display: flex; }
+      .top-nav a, .sub-nav a { display: flex; align-items: center; min-height: 44px; padding: 10px 14px; border-radius: 10px; font-size: 16px; }
+      .top-nav a.nav-cta, .sub-nav a.nav-cta { justify-content: center; margin-top: 4px; }
+    }
   </style>
 </head>
 <body class="no-js">
@@ -385,7 +399,7 @@
         </svg>
         BlueM Partners
       </a>
-      <nav class="top-nav" aria-label="Main menu"><a href="#services">Services</a><a href="#work">Work</a><a href="#contact" class="nav-cta">Contact</a></nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav class="top-nav" id="site-menu" aria-label="Main menu"><a href="/en/ooh/">Out-of-Home</a><a href="/en/fast/">FAST Ads</a><a href="/en/build/">Websites</a><a href="#work">Work</a><a class="nav-cta" href="#contact">Contact</a></nav>
       <details class="lang-menu"><summary class="lang" aria-label="Language"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>EN ▾</summary><ul><li><a href="/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文（简体）</a></li></ul></details>
     </div>
   </header>
@@ -666,5 +680,6 @@
       window.addEventListener('scroll', t, { passive: true }); t();
     })();
   </script>
+  <script src="/assets/nav.js" defer></script>
 </body>
 </html>

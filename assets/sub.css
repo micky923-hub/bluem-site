@@ -151,7 +151,6 @@ footer .yt:hover { color: #FF0000; }
 .sub-lang { display: flex; gap: 0; border-left: 1px solid rgba(255,255,255,.2); padding-left: 6px; }
 .sub-lang a { font-size: 13px; padding: 6px 6px; }
 .sub-lang a[aria-current="page"] { color: var(--sky); }
-@media (max-width: 760px) { .sub-nav a:not(.nav-cta) { display: none; } }
 .top .brand { white-space: nowrap; flex: none; }
 @media (max-width: 760px) { .sub-lang a { padding: 6px 4px; font-size: 12px; } }
 @media (max-width: 400px) { .brand { font-size: 15px; gap: 8px; } .brand svg { width: 28px; } .sub-nav a.nav-cta { padding: 6px 10px; font-size: 14px; } }
@@ -168,3 +167,20 @@ footer .yt:hover { color: #FF0000; }
 .fab-contact:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .fab-contact { transition: none; } }
 @media print { .fab-contact { display: none; } }
+
+/* 휴대폰 메뉴 (☰ 버튼, assets/nav.js) */
+.nav-toggle { display: none; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; margin-left: auto; padding: 0; border: 1px solid rgba(255,255,255,.35); border-radius: 10px; background: transparent; color: var(--on-dark); cursor: pointer; }
+.nav-toggle svg { width: 20px; height: 20px; }
+.nav-toggle .x { display: none; }
+.top.menu-open .nav-toggle .x { display: block; } .top.menu-open .nav-toggle .bars { display: none; }
+.nav-toggle:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
+@media (max-width: 860px) {
+  .nav-toggle { display: inline-flex; }
+  .top .wrap { position: relative; }
+  .top-nav, .sub-nav { display: none; position: absolute; left: 12px; right: 12px; top: calc(100% + 10px); margin: 0; z-index: 30; flex-direction: column; align-items: stretch; gap: 2px; padding: 8px; background: var(--navy); border: 1px solid rgba(255,255,255,.16); border-radius: 14px; box-shadow: 0 18px 40px rgba(0,0,0,.28); }
+  .top.menu-open .top-nav, .top.menu-open .sub-nav { display: flex; }
+  .top-nav a, .sub-nav a { display: flex; align-items: center; min-height: 44px; padding: 10px 14px; border-radius: 10px; font-size: 16px; }
+  .top-nav a.nav-cta, .sub-nav a.nav-cta { justify-content: center; margin-top: 4px; }
+}
+.top .wrap { max-width: 1040px; }
+.sub-nav a, .top-nav a { white-space: nowrap; }

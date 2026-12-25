@@ -123,7 +123,7 @@
         </svg>
         BlueM Partners
       </a>
-      <nav class="sub-nav" aria-label="Main menu"><a href="/en/fast/">Advertising</a><a href="/en/build/">Websites</a><a href="/en/#work">Work</a><a class="nav-cta" href="/en/#contact">Contact</a></nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav class="sub-nav" id="site-menu" aria-label="Main menu"><a href="/en/ooh/">Out-of-Home</a><a href="/en/fast/">FAST Ads</a><a href="/en/build/" aria-current="page">Websites</a><a href="/en/#work">Work</a><a class="nav-cta" href="/en/#contact">Contact</a></nav>
       <nav class="sub-lang" aria-label="Language"><a href="/build/" hreflang="ko">KO</a><a href="/en/build/" hreflang="en" aria-current="page">EN</a><a href="/ja/build/" hreflang="ja">JA</a><a href="/zh/build/" hreflang="zh-Hans">ZH</a></nav>
     </div>
   </header>
@@ -230,5 +230,6 @@
       window.addEventListener('scroll', t, { passive: true }); t();
     })();
   </script>
+  <script src="/assets/nav.js" defer></script>
 </body>
 </html>

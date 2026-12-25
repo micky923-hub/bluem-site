@@ -16,11 +16,11 @@
   <meta property="og:url" content="https://bluem-partners.com/en/fast/">
   <meta property="og:title" content="FAST Advertising | BlueM Partners">
   <meta property="og:description" content="BlueM Partners sells FAST (free ad-supported streaming TV) advertising, channels and sponsorships in Korea together with K20.">
-  <meta property="og:image" content="https://bluem-partners.com/assets/og-image.png">
+  <meta property="og:image" content="https://bluem-partners.com/assets/og-image.png?v=20261225">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.svg?v=20261225" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png?v=20261225" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261225">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -33,7 +33,7 @@
     .stats { display: grid; gap: 12px; grid-template-columns: 1fr; margin: 0; }
     @media (min-width: 600px) { .stats { grid-template-columns: repeat(3, 1fr); } }
     .stat { background: var(--soft); border-radius: 14px; padding: 18px; }
-    .stat strong { display: block; font-size: 26px; color: var(--blue); letter-spacing: -0.02em; line-height: 1.3; }
+    .stat strong { display: block; font-size: 26px; color: var(--link); letter-spacing: -0.02em; line-height: 1.3; }
     .stat span { color: var(--ink); font-size: 15px; }
     .src { margin: 10px 0 0; color: var(--muted); font-size: 13px; }
     .roles { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
@@ -42,7 +42,7 @@
     .roles p { margin: 0; color: var(--muted); }
     .products { display: grid; gap: 16px; }
     .product { border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; }
-    .product .tag { color: var(--blue); font-size: 13px; font-weight: 700; letter-spacing: .04em; }
+    .product .tag { color: var(--link); font-size: 13px; font-weight: 700; letter-spacing: .04em; }
     .product h3 { margin: 4px 0 8px; font-size: 20px; color: var(--title); letter-spacing: -0.02em; }
     .product p { margin: 0 0 12px; }
     .product ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; display: grid; gap: 4px; }
@@ -62,21 +62,21 @@
     .back { display: inline-block; margin-top: 8px; color: var(--muted); font-size: 15px; }
     @media (prefers-color-scheme: dark) {
       .cta { background: var(--card); border: 1px solid var(--line); }
-      .steps li::before { background: var(--blue); }
+      .steps li::before { background: var(--royal); }
     }
     /* AI 진행 흐름 (3단계) */
     .aiflow { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; counter-reset: f; }
     @media (min-width: 720px) { .aiflow { grid-template-columns: repeat(3, 1fr); } }
     .aiflow li { counter-increment: f; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; background: var(--card); }
-    .aiflow .who { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: var(--soft); color: var(--blue); letter-spacing: .02em; }
-    .aiflow .who.human { background: var(--blue); color: var(--paper); }
+    .aiflow .who { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: var(--soft); color: var(--link); letter-spacing: .02em; }
+    .aiflow .who.human { background: var(--royal); color: var(--paper); }
     .aiflow b { display: block; color: var(--title); font-size: 17px; margin: 6px 0 4px; }
-    .aiflow b::before { content: counter(f) ". "; color: var(--blue); }
+    .aiflow b::before { content: counter(f) ". "; color: var(--link); }
     .aiflow p { margin: 0; color: var(--muted); font-size: 15px; }
     .aiflow-note { margin: 12px 0 0; padding: 12px 16px; border-radius: 12px; background: var(--soft); font-size: 15px; color: var(--ink); }
-    .aiflow-more { display: inline-block; margin-top: 10px; color: var(--blue); font-weight: 600; text-decoration: none; font-size: 15px; }
+    .aiflow-more { display: inline-block; margin-top: 10px; color: var(--link); font-weight: 600; text-decoration: none; font-size: 15px; }
     #creators { scroll-margin-top: 20px; }
-    .roles p a { color: var(--blue); font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .roles p a { color: var(--link); font-weight: 600; text-decoration: none; white-space: nowrap; }
     .creator-fit { margin: 14px 0 0; padding: 12px 16px; border-radius: 12px; background: var(--soft); font-size: 15px; }
     .creator-sub { margin: 28px 0 12px; font-size: 18px; color: var(--title); letter-spacing: -0.01em; }
     .creator-btn { margin-top: 20px; }
@@ -86,16 +86,10 @@
   <header class="top">
     <div class="wrap">
       <a class="brand" href="/en/" aria-label="BlueM Partners home">
-        <svg viewBox="0 0 2000 1536" aria-hidden="true">
-          <rect x="0" y="0" width="286" height="1536" rx="143" fill="#FFFFFF"/>
-          <rect x="428" y="500" width="286" height="1036" rx="143" fill="#307FE2"/>
-          <rect x="857" y="928" width="286" height="608" rx="143" fill="#71B0E8"/>
-          <rect x="1285" y="500" width="286" height="1036" rx="143" fill="#307FE2"/>
-          <rect x="1714" y="0" width="286" height="1536" rx="143" fill="#FFFFFF"/>
-        </svg>
+        <svg viewBox="0 0 93 80" aria-hidden="true"><rect x="0" y="0" width="13" height="80" rx="6.5" fill="#FFFFFF"/><rect x="20" y="26" width="13" height="54" rx="6.5" fill="#307FE2"/><rect x="40" y="48" width="13" height="32" rx="6.5" fill="#71B0E8"/><rect x="60" y="26" width="13" height="54" rx="6.5" fill="#307FE2"/><rect x="80" y="0" width="13" height="80" rx="6.5" fill="#FFFFFF"/></svg>
         BlueM Partners
       </a>
-      <nav class="sub-nav" aria-label="Main menu"><a href="/en/fast/">Advertising</a><a href="/en/build/">Websites</a><a href="/en/#work">Work</a><a class="nav-cta" href="/en/#contact">Contact</a></nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav class="sub-nav" id="site-menu" aria-label="Main menu"><a href="/en/ooh/">Out-of-Home</a><a href="/en/fast/" aria-current="page">FAST Ads</a><a href="/en/build/">Websites</a><a href="/en/#work">Work</a><a class="nav-cta" href="/en/#contact">Contact</a></nav>
       <nav class="sub-lang" aria-label="Language"><a href="/fast/" hreflang="ko">KO</a><a href="/en/fast/" hreflang="en" aria-current="page">EN</a><a href="/ja/fast/" hreflang="ja">JA</a><a href="/zh/fast/" hreflang="zh-Hans">ZH</a></nav>
     </div>
   </header>
@@ -219,5 +213,6 @@
       window.addEventListener('scroll', t, { passive: true }); t();
     })();
   </script>
+  <script src="/assets/nav.js" defer></script>
 </body>
 </html>

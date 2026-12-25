@@ -16,11 +16,11 @@
   <meta property="og:url" content="https://bluem-partners.com/ja/build/">
   <meta property="og:title" content="ホームページ・サービス構築 | BlueM Partners">
   <meta property="og:description" content="BlueM Partnersは、会社のホームページからブログ・コミュニティなどのWebサービスまで、企画・デザイン・開発・公開・運営をまとめて担当します。">
-  <meta property="og:image" content="https://bluem-partners.com/assets/og-image.png">
+  <meta property="og:image" content="https://bluem-partners.com/assets/og-image.png?v=20261225">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.svg?v=20261225" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png?v=20261225" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261225">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -34,7 +34,7 @@
     .stats { display: grid; gap: 12px; grid-template-columns: 1fr; margin: 0; }
     @media (min-width: 600px) { .stats { grid-template-columns: repeat(3, 1fr); } }
     .stat { background: var(--soft); border-radius: 14px; padding: 18px; }
-    .stat strong { display: block; font-size: 26px; color: var(--blue); letter-spacing: -0.02em; line-height: 1.3; }
+    .stat strong { display: block; font-size: 26px; color: var(--link); letter-spacing: -0.02em; line-height: 1.3; }
     .stat span { color: var(--ink); font-size: 15px; }
     .src { margin: 10px 0 0; color: var(--muted); font-size: 13px; }
     .roles { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
@@ -43,7 +43,7 @@
     .roles p { margin: 0; color: var(--muted); }
     .products { display: grid; gap: 16px; }
     .product { border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; }
-    .product .tag { color: var(--blue); font-size: 13px; font-weight: 700; letter-spacing: .04em; }
+    .product .tag { color: var(--link); font-size: 13px; font-weight: 700; letter-spacing: .04em; }
     .product h3 { margin: 4px 0 8px; font-size: 20px; color: var(--title); letter-spacing: -0.02em; }
     .product p { margin: 0 0 12px; }
     .product ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; display: grid; gap: 4px; }
@@ -63,7 +63,7 @@
     .back { display: inline-block; margin-top: 8px; color: var(--muted); font-size: 15px; }
     @media (prefers-color-scheme: dark) {
       .cta { background: var(--card); border: 1px solid var(--line); }
-      .steps li::before { background: var(--blue); }
+      .steps li::before { background: var(--royal); }
     }
     .steps.flow li { align-items: flex-start; }
     .steps.flow li::before { margin-top: 1px; }
@@ -71,7 +71,7 @@
     .steps.flow span { display: block; color: var(--muted); font-size: 15px; }
     .case-link { margin: 16px 0 0; padding: 14px 16px; border-left: 3px solid var(--sky); background: var(--soft); border-radius: 0 12px 12px 0; }
     .case-link b { color: var(--title); }
-    .case-link a { display: inline-block; margin-top: 4px; color: var(--blue); font-weight: 600; text-decoration: none; }
+    .case-link a { display: inline-block; margin-top: 4px; color: var(--link); font-weight: 600; text-decoration: none; }
     /* AI 팀 조직도 */
     .org-top { display: flex; justify-content: center; }
     .org-ceo { background: var(--tint2); border: 2px solid var(--blue); border-radius: 14px; padding: 14px 22px; text-align: center; }
@@ -81,7 +81,7 @@
     .org-teams { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
     @media (min-width: 600px) { .org-teams { grid-template-columns: 1fr 1fr; } }
     .org-teams li { border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; background: var(--card); }
-    .org-teams .team { display: block; color: var(--blue); font-size: 13px; font-weight: 700; letter-spacing: .04em; }
+    .org-teams .team { display: block; color: var(--link); font-size: 13px; font-weight: 700; letter-spacing: .04em; }
     .org-teams b { display: block; color: var(--title); font-size: 17px; margin: 2px 0 6px; }
     .org-teams .pair { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 6px; font-size: 14px; }
     .org-teams .pair i { font-style: normal; padding: 3px 10px; border-radius: 999px; background: var(--soft); color: var(--ink); }
@@ -92,9 +92,9 @@
     .org-gate b { display: block; color: var(--title); }
     .org-gate span { color: var(--muted); font-size: 15px; }
     .org-teams .pair i { display: inline-flex; align-items: center; gap: 5px; }
-    .org-teams .pair i::before, .ico-ai::before { content: ""; flex: none; width: 13px; height: 13px; background: var(--blue); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l2.2 6.3L20.5 10.5l-6.3 2.2L12 19l-2.2-6.3L3.5 10.5l6.3-2.2z'/%3E%3Cpath d='M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l2.2 6.3L20.5 10.5l-6.3 2.2L12 19l-2.2-6.3L3.5 10.5l6.3-2.2z'/%3E%3Cpath d='M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z'/%3E%3C/svg%3E") center / contain no-repeat; }
+    .org-teams .pair i::before, .ico-ai::before { content: ""; flex: none; width: 13px; height: 13px; background: var(--royal); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l2.2 6.3L20.5 10.5l-6.3 2.2L12 19l-2.2-6.3L3.5 10.5l6.3-2.2z'/%3E%3Cpath d='M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l2.2 6.3L20.5 10.5l-6.3 2.2L12 19l-2.2-6.3L3.5 10.5l6.3-2.2z'/%3E%3Cpath d='M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z'/%3E%3C/svg%3E") center / contain no-repeat; }
     .org-ceo b { display: flex !important; justify-content: center; align-items: center; gap: 8px; }
-    .org-ceo b::before, .ico-human::before { content: ""; flex: none; width: 18px; height: 18px; background: var(--blue); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='8' r='4.2'/%3E%3Cpath d='M3.5 21c.8-4.4 4.2-7 8.5-7s7.7 2.6 8.5 7z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='8' r='4.2'/%3E%3Cpath d='M3.5 21c.8-4.4 4.2-7 8.5-7s7.7 2.6 8.5 7z'/%3E%3C/svg%3E") center / contain no-repeat; }
+    .org-ceo b::before, .ico-human::before { content: ""; flex: none; width: 18px; height: 18px; background: var(--royal); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='8' r='4.2'/%3E%3Cpath d='M3.5 21c.8-4.4 4.2-7 8.5-7s7.7 2.6 8.5 7z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='8' r='4.2'/%3E%3Cpath d='M3.5 21c.8-4.4 4.2-7 8.5-7s7.7 2.6 8.5 7z'/%3E%3C/svg%3E") center / contain no-repeat; }
     .ico-ai, .ico-human { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; color: var(--title); }
     .ico-human::before { width: 14px; height: 14px; }
     .org-key { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; margin: 14px 0 0; font-size: 14px; }
@@ -106,7 +106,7 @@
     .faq details { border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 0 18px; }
     .faq summary { cursor: pointer; list-style: none; padding: 16px 0; font-weight: 700; color: var(--title); display: flex; justify-content: space-between; gap: 12px; }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; color: var(--blue); font-weight: 700; }
+    .faq summary::after { content: "+"; color: var(--link); font-weight: 700; }
     .faq details[open] summary::after { content: "−"; }
     .faq p { margin: 0 0 16px; color: var(--muted); }
   </style>
@@ -115,16 +115,10 @@
   <header class="top">
     <div class="wrap">
       <a class="brand" href="/ja/" aria-label="BlueM Partners ホーム">
-        <svg viewBox="0 0 2000 1536" aria-hidden="true">
-          <rect x="0" y="0" width="286" height="1536" rx="143" fill="#FFFFFF"/>
-          <rect x="428" y="500" width="286" height="1036" rx="143" fill="#307FE2"/>
-          <rect x="857" y="928" width="286" height="608" rx="143" fill="#71B0E8"/>
-          <rect x="1285" y="500" width="286" height="1036" rx="143" fill="#307FE2"/>
-          <rect x="1714" y="0" width="286" height="1536" rx="143" fill="#FFFFFF"/>
-        </svg>
+        <svg viewBox="0 0 93 80" aria-hidden="true"><rect x="0" y="0" width="13" height="80" rx="6.5" fill="#FFFFFF"/><rect x="20" y="26" width="13" height="54" rx="6.5" fill="#307FE2"/><rect x="40" y="48" width="13" height="32" rx="6.5" fill="#71B0E8"/><rect x="60" y="26" width="13" height="54" rx="6.5" fill="#307FE2"/><rect x="80" y="0" width="13" height="80" rx="6.5" fill="#FFFFFF"/></svg>
         BlueM Partners
       </a>
-      <nav class="sub-nav" aria-label="メインメニュー"><a href="/ja/fast/">広告メディア</a><a href="/ja/build/">ホームページ構築</a><a href="/ja/#work">事例</a><a class="nav-cta" href="/ja/#contact">お問い合わせ</a></nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav class="sub-nav" id="site-menu" aria-label="メインメニュー"><a href="/ja/ooh/">屋外広告</a><a href="/ja/fast/">FAST広告</a><a href="/ja/build/" aria-current="page">ホームページ構築</a><a href="/ja/#work">事例</a><a class="nav-cta" href="/ja/#contact">お問い合わせ</a></nav>
       <nav class="sub-lang" aria-label="Language"><a href="/build/" hreflang="ko">KO</a><a href="/en/build/" hreflang="en">EN</a><a href="/ja/build/" hreflang="ja" aria-current="page">JA</a><a href="/zh/build/" hreflang="zh-Hans">ZH</a></nav>
     </div>
   </header>
@@ -231,5 +225,6 @@
       window.addEventListener('scroll', t, { passive: true }); t();
     })();
   </script>
+  <script src="/assets/nav.js" defer></script>
 </body>
 </html>

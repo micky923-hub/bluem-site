@@ -19,15 +19,15 @@
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="ブルーエムパートナーズ BlueM Partners | 信頼できるビジネスパートナー">
   <meta property="og:description" content="新しい広告メディアと、ホームページ・サービス構築を、それを必要とする企業とつなぎます。">
-  <meta property="og:image" content="https://bluem-partners.com/assets/og-image.png">
+  <meta property="og:image" content="https://bluem-partners.com/assets/og-image.png?v=20261225">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.svg?v=20261225" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png?v=20261225" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261225">
   <link rel="manifest" href="/site.webmanifest">
 
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -35,25 +35,30 @@
 
   <style>
     :root {
+      --royal: #2563EB; --obsidian: #09182E; --cyan: #06B6D4; --gold: #F59E0B; --gold-soft: #E5C97B; --on-navy-muted: #B8C6D8;
+      --link: var(--royal);
+      --hero-bg: radial-gradient(120% 130% at 78% 10%, #173463 0%, #0C2340 42%, #09182E 100%);
+      --hero-grid: linear-gradient(rgba(113,176,232,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(113,176,232,.055) 1px, transparent 1px);
       --navy: #0C2340;
       --blue: #307FE2;
       --sky: #71B0E8;
-      --ink: #14213A;
-      --muted: #5B6578;
-      --line: #E3E8F0;
+      --ink: #111827;
+      --muted: #64748B;
+      --line: #E2E8F0;
       --paper: #FFFFFF;
-      --soft: #F4F7FB;
+      --soft: #F8FAFC;
       --card: #FFFFFF;
       --field-line: #CBD3DF;
       --title: var(--navy);
       --on-dark: #FFFFFF;
       --ill-bg: #E8F1FD;
-      --max: 1040px;
+      --max: 1140px;
       color-scheme: light dark;
     }
     /* 야간 모드: 방문자 기기가 다크 모드면 자동으로 바뀐다 */
     @media (prefers-color-scheme: dark) {
       :root {
+      --link: var(--sky);
         --paper: #0A1424;
         --soft: #0F1C30;
         --card: #13233A;
@@ -93,7 +98,7 @@
 
     .top .wrap { display: flex; justify-content: space-between; align-items: center; }
     .lang { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid rgba(255,255,255,.35);
-            border-radius: 999px; color: #fff; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
+            border-radius: 10px; color: #fff; text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
     .lang:hover { border-color: #fff; background: rgba(255,255,255,.08); }
 
     .lang-menu { position: relative; }
@@ -103,11 +108,11 @@
                     background: var(--card); border-radius: 12px; box-shadow: 0 12px 30px rgba(12,35,64,.25); z-index: 5; }
     .lang-menu li a { display: block; padding: 9px 12px; border-radius: 8px; color: var(--title); text-decoration: none; font-size: 15px; font-weight: 600; }
     .lang-menu li a:hover { background: var(--soft); }
-    .lang-menu li a[aria-current="page"] { color: var(--blue); }
+    .lang-menu li a[aria-current="page"] { color: var(--link); }
     /* ② 첫 화면 */
     .hero {
       position: relative; overflow: hidden;
-      background: var(--navy); color: #fff;
+      background: var(--hero-bg); color: #fff;
       display: flex; align-items: center;
       padding: 120px 0 96px;
     }
@@ -128,29 +133,29 @@
     }
     .hero .lead {
       margin: 22px 0 34px; max-width: 34em;
-      font-size: clamp(17px, 2.4vw, 20px); color: #D5DEEB;
+      font-size: clamp(17px, 2.4vw, 20px); color: var(--on-navy-muted);
     }
     .btn {
       display: inline-flex; align-items: center; gap: 8px;
-      min-height: 52px; padding: 0 26px; border-radius: 999px;
-      background: var(--blue); color: #fff; text-decoration: none;
+      min-height: 52px; padding: 0 26px; border-radius: 10px;
+      background: var(--royal); color: #fff; text-decoration: none;
       font-weight: 700; font-size: 19px;
       transition: background .2s, transform .2s;
     }
-    .btn:hover { background: #2A6FC8; transform: translateY(-1px); }
+    .btn:hover { background: var(--royal); filter: brightness(.9); transform: translateY(-1px); }
     .btn:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn.line { background: transparent; border: 1px solid rgba(255,255,255,.45); font-size: 16px; }
     .btn.line:hover { background: rgba(255,255,255,.08); border-color: #fff; }
     .btn.ghost { background: var(--card); color: var(--title); border: 1px solid var(--field-line); font-size: 16px; }
-    .btn.ghost:hover { background: var(--card); border-color: var(--blue); color: var(--blue); }
+    .btn.ghost:hover { background: var(--card); border-color: var(--link); color: var(--link); }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 
     /* 공통 구역 */
     section.block { padding: 84px 0; }
     section.block.soft { background: var(--soft); }
     .label {
-      margin: 0 0 10px; color: var(--blue);
+      margin: 0 0 10px; color: var(--link);
       font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
     }
     h2 {
@@ -176,15 +181,15 @@
     .card h3 { margin: 0 0 10px; font-size: 20px; letter-spacing: -0.02em; color: var(--title); }
     .card p { margin: 0; color: var(--muted); font-size: 16px; }
     .card .more {
-      display: inline-block; margin-top: 14px; color: var(--blue);
+      display: inline-block; margin-top: 14px; color: var(--link);
       font-size: 15px; font-weight: 600; text-decoration: none;
     }
     .card .more:hover { text-decoration: underline; }
     /* 머리글 메뉴 */
     .top-nav { display: flex; align-items: center; gap: 4px; margin-left: auto; margin-right: 12px; }
-    .top-nav a { color: rgba(255,255,255,.85); text-decoration: none; font-size: 15px; font-weight: 600; padding: 6px 10px; border-radius: 999px; }
+    .top-nav a { color: rgba(255,255,255,.85); text-decoration: none; font-size: 15px; font-weight: 600; padding: 6px 10px; border-radius: 10px; }
     .top-nav a:hover { color: var(--on-dark); background: rgba(255,255,255,.08); }
-    .top-nav a.nav-cta { background: var(--blue); color: var(--on-dark); }
+    .top-nav a.nav-cta { background: var(--royal); color: var(--on-dark); }
     @media (max-width: 640px) { .hero .mark { opacity: .06; } }
     /* 목적별 길 */
     .paths { margin-top: 28px; }
@@ -202,7 +207,7 @@
     .work-body strong { font-size: 22px; color: var(--title); letter-spacing: -0.02em; }
     .work-flow, .work-chips { margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
     .work-flow li, .work-chips li { font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--soft); color: var(--title); }
-    .work-flow li + li::before { content: "→ "; color: var(--blue); }
+    .work-flow li + li::before { content: "→ "; color: var(--link); }
     @media (min-width: 860px) { .work { flex-direction: row; } .work img { width: 55%; flex: none; aspect-ratio: auto; height: auto; border-bottom: 0; border-right: 1px solid var(--line); } .work-body { justify-content: center; padding: 28px; } }
     /* 문의 띠 */
     .band { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; padding: 18px 22px; border-radius: 16px; background: var(--soft); }
@@ -210,7 +215,7 @@
     /* 문의 뒤 진행 순서 */
     .next-steps { margin: 0 auto 28px; padding: 0; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; counter-reset: n; max-width: 760px; }
     .next-steps li { counter-increment: n; font-size: 14px; font-weight: 600; color: var(--title); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); }
-    .next-steps li::before { content: counter(n) ". "; color: var(--blue); }
+    .next-steps li::before { content: counter(n) ". "; color: var(--link); }
     .steps-h { margin: 0 0 12px !important; font-size: 15px; font-weight: 700; color: var(--muted) !important; }
     .card .more + .more { display: block; margin-top: 8px; }
 
@@ -229,10 +234,10 @@
       background: var(--navy); color: #fff; font-weight: 800; font-size: 22px; letter-spacing: -0.02em;
     }
     .case-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-    .case-tag { color: var(--blue); font-size: 14px; font-weight: 700; }
+    .case-tag { color: var(--link); font-size: 14px; font-weight: 700; }
     .case-body strong { font-size: 22px; color: var(--title); letter-spacing: -0.02em; }
     .case-desc { color: var(--muted); max-width: 40em; }
-    .case-link { margin-top: 6px; color: var(--blue); font-weight: 600; font-size: 15px; }
+    .case-link { margin-top: 6px; color: var(--link); font-weight: 600; font-size: 15px; }
     @media (max-width: 480px) { .case { flex-direction: column; gap: 16px; } .case-mark { width: 52px; height: 52px; font-size: 18px; border-radius: 14px; } }
 
     /* ⑤ 일하는 방식 */
@@ -243,7 +248,7 @@
     .way::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--way-c, var(--blue)); }
     .way:nth-child(1) { --way-c: var(--title); } .way:nth-child(2) { --way-c: var(--blue); } .way:nth-child(3) { --way-c: var(--sky); }
     .way-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
-    .way-ico { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; background: var(--ill-bg); color: var(--blue); }
+    .way-ico { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; background: var(--ill-bg); color: var(--link); }
     .way:nth-child(1) .way-ico { color: var(--title); }
     .way-no { font-size: 34px; font-weight: 800; letter-spacing: -0.03em; color: var(--line); line-height: 1; }
     .way strong { display: block; font-size: 22px; color: var(--title); letter-spacing: -0.02em; margin-bottom: 8px; }
@@ -282,7 +287,7 @@
     .contact { text-align: center; }
     .contact h2 { margin-bottom: 14px; }
     .contact p { margin: 0 0 30px; color: var(--muted); }
-    .contact p.label { margin: 0 0 10px; color: var(--blue); }
+    .contact p.label { margin: 0 0 10px; color: var(--link); }
     .mail {
       display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;
       margin-top: 18px; color: var(--muted); font-size: 15px;
@@ -293,9 +298,9 @@
       font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
       transition: border-color .2s, color .2s;
     }
-    .copy:hover { border-color: var(--blue); color: var(--blue); }
+    .copy:hover { border-color: var(--link); color: var(--link); }
     .copy:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
-    .copy.done { border-color: var(--blue); color: var(--blue); }
+    .copy.done { border-color: var(--link); color: var(--link); }
 
     /* ⑦ 바닥글 */
     footer {
@@ -309,7 +314,7 @@
     footer .yt:hover { color: #FF0000; }
 
     /* 스크롤 때 살짝 나타나기 (움직임 줄이기 설정이면 끔) */
-    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal { opacity: 0; transform: translateY(14px); transition: opacity .2s ease, transform .2s ease; }
     .reveal.on { opacity: 1; transform: none; }
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1; transform: none; transition: none; }
@@ -343,28 +348,28 @@
       color: var(--title); font: inherit; font-weight: 700; font-size: 15px;
       text-decoration: none; cursor: pointer;
     }
-    .mail-help .opt.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .mail-help .opt.primary { background: var(--royal); border-color: var(--link); color: #fff; }
     .mail-help .close { margin-top: 6px; border: 0; background: none; color: var(--muted); font-weight: 500; }
       body { font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; word-break: normal; line-break: strict; }
     /* AI 진행 흐름 (3단계) */
     .aiflow { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; counter-reset: f; }
     @media (min-width: 720px) { .aiflow { grid-template-columns: repeat(3, 1fr); } }
     .aiflow li { counter-increment: f; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; background: var(--card); }
-    .aiflow .who { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: var(--soft); color: var(--blue); letter-spacing: .02em; }
-    .aiflow .who.human { background: var(--blue); color: var(--paper); }
+    .aiflow .who { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: var(--soft); color: var(--link); letter-spacing: .02em; }
+    .aiflow .who.human { background: var(--royal); color: var(--paper); }
     .aiflow b { display: block; color: var(--title); font-size: 17px; margin: 6px 0 4px; }
-    .aiflow b::before { content: counter(f) ". "; color: var(--blue); }
+    .aiflow b::before { content: counter(f) ". "; color: var(--link); }
     .aiflow p { margin: 0; color: var(--muted); font-size: 15px; }
     .aiflow-note { margin: 12px 0 0; padding: 12px 16px; border-radius: 12px; background: var(--soft); font-size: 15px; color: var(--ink); }
-    .aiflow-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; min-height: 46px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--blue); color: var(--blue); background: var(--card); font-weight: 700; text-decoration: none; font-size: 15px; transition: background .2s, color .2s; }
+    .aiflow-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; min-height: 46px; padding: 0 20px; border-radius: 10px; border: 1px solid var(--blue); color: var(--link); background: var(--card); font-weight: 700; text-decoration: none; font-size: 15px; transition: background .2s, color .2s; }
     .person .aiflow-more { align-self: flex-start; margin-top: 14px; }
-    .aiflow-more:hover { background: var(--blue); color: var(--on-dark); }
+    .aiflow-more:hover { background: var(--royal); color: var(--on-dark); }
     .aiflow-more:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
     #work .aiflow-wrap { margin-top: 28px; }
     #work .aiflow-wrap h3 { margin: 0 0 12px; font-size: 20px; color: var(--title); }
-    .fab-contact { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 9; display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 20px; border-radius: 999px; background: var(--blue); color: var(--on-dark); font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: 0 10px 28px rgba(12,35,64,.28); opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity .25s, transform .25s, background .2s; }
+    .fab-contact { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 9; display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 20px; border-radius: 10px; background: var(--royal); color: var(--on-dark); font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: 0 10px 28px rgba(12,35,64,.28); opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity .25s, transform .25s, background .2s; }
     .fab-contact.show { opacity: 1; transform: none; pointer-events: auto; }
-    .fab-contact:hover { background: #2A6FC8; }
+    .fab-contact:hover { background: var(--royal); filter: brightness(.9); }
     .fab-contact:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .fab-contact { transition: none; } }
 @media print { .fab-contact { display: none; } }
@@ -383,6 +388,16 @@
       .top-nav a, .sub-nav a { display: flex; align-items: center; min-height: 44px; padding: 10px 14px; border-radius: 10px; font-size: 16px; }
       .top-nav a.nav-cta, .sub-nav a.nav-cta { justify-content: center; margin-top: 4px; }
     }
+
+/* 디자인 시스템 v2.0 (2026-12-25 대표 채택) */
+.hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: var(--hero-grid); background-size: 28px 28px;
+  -webkit-mask-image: radial-gradient(120% 100% at 72% 18%, #000 0%, transparent 72%); mask-image: radial-gradient(120% 100% at 72% 18%, #000 0%, transparent 72%); }
+.hero > .wrap { position: relative; z-index: 1; }
+.eyebrow { letter-spacing: .16em; font-weight: 700; display: flex; align-items: center; gap: 12px; }
+.eyebrow::before { content: ""; width: 28px; height: 2px; border-radius: 2px; background: var(--gold-soft); flex: none; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+@media (max-width: 640px) { .eyebrow { font-size: 12px; letter-spacing: .12em; gap: 10px; } .eyebrow::before { width: 20px; } }
+
   </style>
 </head>
 <body class="no-js">
@@ -391,13 +406,7 @@
   <header class="top">
     <div class="wrap">
       <a class="brand" href="/" aria-label="ブルーエムパートナーズ ホーム">
-        <svg viewBox="0 0 2000 1536" aria-hidden="true">
-          <rect x="0" y="0" width="286" height="1536" rx="143" fill="#FFFFFF"/>
-          <rect x="428" y="500" width="286" height="1036" rx="143" fill="#307FE2"/>
-          <rect x="857" y="928" width="286" height="608" rx="143" fill="#71B0E8"/>
-          <rect x="1285" y="500" width="286" height="1036" rx="143" fill="#307FE2"/>
-          <rect x="1714" y="0" width="286" height="1536" rx="143" fill="#FFFFFF"/>
-        </svg>
+        <svg viewBox="0 0 93 80" aria-hidden="true"><rect x="0" y="0" width="13" height="80" rx="6.5" fill="#FFFFFF"/><rect x="20" y="26" width="13" height="54" rx="6.5" fill="#307FE2"/><rect x="40" y="48" width="13" height="32" rx="6.5" fill="#71B0E8"/><rect x="60" y="26" width="13" height="54" rx="6.5" fill="#307FE2"/><rect x="80" y="0" width="13" height="80" rx="6.5" fill="#FFFFFF"/></svg>
         BlueM Partners
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav class="top-nav" id="site-menu" aria-label="メインメニュー"><a href="/ja/ooh/">屋外広告</a><a href="/ja/fast/">FAST広告</a><a href="/ja/build/">ホームページ構築</a><a href="#work">事例</a><a class="nav-cta" href="#contact">お問い合わせ</a></nav>
@@ -408,13 +417,7 @@
   <main>
     <!-- ② 첫 화면 -->
     <section class="hero">
-      <svg class="mark" viewBox="0 0 2000 1536" aria-hidden="true">
-        <rect x="0" y="0" width="286" height="1536" rx="143" fill="#FFFFFF"/>
-        <rect x="428" y="500" width="286" height="1036" rx="143" fill="#307FE2"/>
-        <rect x="857" y="928" width="286" height="608" rx="143" fill="#71B0E8"/>
-        <rect x="1285" y="500" width="286" height="1036" rx="143" fill="#307FE2"/>
-        <rect x="1714" y="0" width="286" height="1536" rx="143" fill="#FFFFFF"/>
-      </svg>
+      <svg viewBox="0 0 93 80" class="mark" aria-hidden="true"><rect x="0" y="0" width="13" height="80" rx="6.5" fill="#FFFFFF"/><rect x="20" y="26" width="13" height="54" rx="6.5" fill="#307FE2"/><rect x="40" y="48" width="13" height="32" rx="6.5" fill="#71B0E8"/><rect x="60" y="26" width="13" height="54" rx="6.5" fill="#307FE2"/><rect x="80" y="0" width="13" height="80" rx="6.5" fill="#FFFFFF"/></svg>
       <div class="wrap">
         <p class="eyebrow">Media &amp; Technology Sales House · Korea</p>
         <h1>信頼できる<br><span style="white-space:nowrap">ビジネスパートナー。</span></h1>

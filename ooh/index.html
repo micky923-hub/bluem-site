@@ -16,11 +16,11 @@
   <meta property="og:url" content="https://bluem-partners.com/ooh/">
   <meta property="og:title" content="옥외광고 | 블루엠파트너스 BlueM Partners">
   <meta property="og:description" content="블루엠파트너스는 아파트 엘리베이터 화면, 도심 디지털·옥외 매체, 프로그래매틱 DOOH 같은 옥외광고 매체를 광고주·대행사와 연결합니다. 공공기관·정부광고도 진행합니다.">
-  <meta property="og:image" content="https://bluem-partners.com/assets/og-image.png">
+  <meta property="og:image" content="https://bluem-partners.com/assets/og-image.png?v=20261225">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" href="/assets/favicon.svg?v=20261225" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png?v=20261225" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261225">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -33,9 +33,9 @@
     .products { display: grid; gap: 16px; }
     @media (min-width: 860px) { .products { grid-template-columns: repeat(3, 1fr); } }
     .product { border: 1px solid var(--line); border-top: 6px solid var(--title); border-radius: 16px; padding: 22px 20px; background: var(--card); }
-    .product:nth-child(2) { border-top-color: var(--blue); }
+    .product:nth-child(2) { border-top-color: var(--link); }
     .product:nth-child(3) { border-top-color: var(--sky); }
-    .product .tag { color: var(--blue); font-size: 13px; font-weight: 700; letter-spacing: .04em; }
+    .product .tag { color: var(--link); font-size: 13px; font-weight: 700; letter-spacing: .04em; }
     .product h3 { margin: 4px 0 8px; font-size: 20px; color: var(--title); letter-spacing: -0.02em; }
     .product p { margin: 0 0 12px; }
     .product ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 15px; display: grid; gap: 4px; }
@@ -64,7 +64,7 @@
     .back { display: inline-block; margin-top: 8px; color: var(--muted); font-size: 15px; }
     @media (prefers-color-scheme: dark) {
       .cta { background: var(--card); border: 1px solid var(--line); }
-      .steps li::before { background: var(--blue); }
+      .steps li::before { background: var(--royal); }
     }
   </style>
 </head>
@@ -72,13 +72,7 @@
   <header class="top">
     <div class="wrap">
       <a class="brand" href="/" aria-label="블루엠파트너스 홈">
-        <svg viewBox="0 0 2000 1536" aria-hidden="true">
-          <rect x="0" y="0" width="286" height="1536" rx="143" fill="#FFFFFF"/>
-          <rect x="428" y="500" width="286" height="1036" rx="143" fill="#307FE2"/>
-          <rect x="857" y="928" width="286" height="608" rx="143" fill="#71B0E8"/>
-          <rect x="1285" y="500" width="286" height="1036" rx="143" fill="#307FE2"/>
-          <rect x="1714" y="0" width="286" height="1536" rx="143" fill="#FFFFFF"/>
-        </svg>
+        <svg viewBox="0 0 93 80" aria-hidden="true"><rect x="0" y="0" width="13" height="80" rx="6.5" fill="#FFFFFF"/><rect x="20" y="26" width="13" height="54" rx="6.5" fill="#307FE2"/><rect x="40" y="48" width="13" height="32" rx="6.5" fill="#71B0E8"/><rect x="60" y="26" width="13" height="54" rx="6.5" fill="#307FE2"/><rect x="80" y="0" width="13" height="80" rx="6.5" fill="#FFFFFF"/></svg>
         BlueM Partners
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav class="sub-nav" id="site-menu" aria-label="주요 메뉴"><a href="/ooh/" aria-current="page">옥외광고</a><a href="/fast/">FAST 광고</a><a href="/build/">홈페이지 구축</a><a href="/#work">사례</a><a class="nav-cta" href="/contact/">문의</a></nav>

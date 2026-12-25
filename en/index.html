@@ -410,6 +410,34 @@
 .step strong { display: block; font-size: 17px; color: var(--title); margin-bottom: 6px; }
 .step p { margin: 0; font-size: 15px; color: var(--muted); line-height: 1.6; }
 @media (min-width: 760px) { .step:not(:last-child)::after { content: ""; position: absolute; top: 36px; right: -13px; width: 10px; height: 10px; border-top: 2px solid var(--sky); border-right: 2px solid var(--sky); transform: rotate(45deg); } }
+
+/* 디자인 2단계 (2026-12-25 대표 채택) (v2.0 가이드: 큰 제목·카드·남색 띠·영문 라벨·바닥글) */
+.hero h1 { font-weight: 900; font-size: clamp(44px, 10.5vw, 88px); letter-spacing: -0.045em; line-height: 1.1; }
+.hero .lead { margin-top: 26px; }
+.label { font-size: 12px; letter-spacing: .22em; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+.label::before { content: ""; width: 20px; height: 2px; border-radius: 2px; background: currentColor; opacity: .55; flex: none; }
+.contact .label { justify-content: center; }
+h2 { font-weight: 900; letter-spacing: -0.04em; }
+.card, .way, .work, .case, .person { border-radius: 14px; box-shadow: 0 1px 2px rgba(12,35,64,.04), 0 10px 28px -12px rgba(12,35,64,.12); }
+.video { border-radius: 14px; box-shadow: 0 24px 48px -24px rgba(12,35,64,.45); }
+.way-ico { border-radius: 12px; }
+#how { overflow-x: clip; padding-bottom: 0; }
+.steps-band { position: relative; margin: 64px calc(50% - 50vw) 0; padding: 64px max(20px, calc(50vw - 550px)) 76px; background: var(--hero-bg); color: #fff; overflow: hidden; }
+.steps-band::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: var(--hero-grid); background-size: 28px 28px; -webkit-mask-image: radial-gradient(120% 100% at 72% 18%, #000 0%, transparent 72%); mask-image: radial-gradient(120% 100% at 72% 18%, #000 0%, transparent 72%); }
+.steps-band > * { position: relative; }
+.steps-band .steps-title { margin: 0 0 28px; font-size: clamp(22px, 3.4vw, 28px); letter-spacing: -0.03em; font-weight: 800; color: #fff; display: flex; align-items: center; gap: 10px; }
+.steps-band .steps-title::before { content: ""; width: 28px; height: 2px; border-radius: 2px; background: var(--gold-soft); }
+.steps-band .step { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.14); }
+.steps-band .step-no { color: var(--sky); font-size: 40px; font-weight: 900; }
+.steps-band .step strong { color: #fff; font-size: 19px; }
+.steps-band .step p { color: var(--on-navy-muted); }
+@media (min-width: 760px) { .steps-band .step:not(:last-child)::after { border-color: var(--gold-soft); } }
+footer { position: relative; overflow: hidden; border-top: 0; padding: 40px 0 48px; background: var(--hero-bg); color: var(--on-navy-muted); }
+footer::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: var(--hero-grid); background-size: 28px 28px; }
+footer .wrap { position: relative; }
+footer .slogan { color: #fff; font-weight: 800; font-size: 17px; }
+footer a, footer .yt { color: var(--on-navy-muted); }
+footer .yt:hover { color: #fff; }
   </style>
 </head>
 <body class="no-js">
@@ -528,6 +556,7 @@
             <p>We aim to be the partner you come back to, not a one-time vendor.</p>
           </div>
         </div>
+        <div class="steps-band">
         <h3 class="steps-title reveal">How a project runs</h3>
         <ol class="steps">
           <li class="step reveal"><span class="step-no" aria-hidden="true">01</span><strong>Assess</strong><p>We listen to your goals and where things stand today.</p></li>
@@ -535,6 +564,7 @@
           <li class="step reveal"><span class="step-no" aria-hidden="true">03</span><strong>Execute & sell</strong><p>We handle everything from contract to delivery ourselves.</p></li>
           <li class="step reveal"><span class="step-no" aria-hidden="true">04</span><strong>Report results</strong><p>When it is done, we report the results back to you.</p></li>
         </ol>
+        </div>
       </div>
     </section>
 
